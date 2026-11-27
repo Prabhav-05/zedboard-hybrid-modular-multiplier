@@ -1,0 +1,20 @@
+{
+  "modulus_hex": "a142764640cad542fc8ea22ca5355caef4e27728d8c42dc09ae45d141852200c3e6e0db046093f3037c85110e860438ae9f19fe0295e6a1a080418f23e548cbcebbee3f3cf59c4efef42440f1e97d6be884db11fbf9a315a0a45fe728cad6533e51ae46963d4cb7121b37ecbca0c8afabc34389357790ee03d2237507e4ec673",
+  "seed": 2024,
+  "directed_cases": 121,
+  "random_cases": 1000,
+  "total_cases": 1121,
+  "fold_widths": [
+    1537,
+    1282,
+    1154
+  ],
+  "coarse_width": 1030,
+  "residue_rom_entries_1024bit": 528,
+  "correction_rom_entries_2080bit": 128,
+  "correction_branch_counts": {
+    "first": 691,
+    "second": 430
+  },
+  "validation": "Python hybrid equations match direct arbitrary-precision modulo"
+}

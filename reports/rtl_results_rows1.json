@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "transactions": 1121,
+  "cycles": 79124,
+  "clock_hz": 50000000,
+  "rows_per_cycle": 1,
+  "first_result_valid_latency_cycles": 158,
+  "minimum_observed_input_interval_cycles": 68,
+  "minimum_observed_output_interval_cycles": 23,
+  "maximum_latency_including_test_stalls_cycles": 2999,
+  "stage_a_busy_cycles_per_transaction": 67.00,
+  "stage_b_busy_cycles_per_transaction": 66.00,
+  "stage_c_busy_cycles_per_transaction": 22.00,
+  "steady_state_cycles_per_result": 67.91,
+  "overlap_ab_cycles": 73920,
+  "overlap_abc_cycles": 23500,
+  "first_correction_branch": 691,
+  "second_correction_branch": 430,
+  "reset_cancellation": true,
+  "backpressure": true
+}

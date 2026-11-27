@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.Xil/
+.hbs/
+build/
+xsim.dir/
+*.jou
+*.log
+*.wdb
+*.vcd
+*.dcp
+*.bit
+reports/board_wrapper_results*.json
+reports/python_results.json
+reports/rtl_results.json
+reports/vivado_staging_results.json
